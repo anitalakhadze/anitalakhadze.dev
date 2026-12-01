@@ -100,7 +100,7 @@ Now it’s time to set up the authorization. This type of scenario is pretty com
 However, before we learn that, we must first figure out how to obtain that object. The answer is quite similar to how you got the authentication object in the first place. That’s done by overriding the configure() method of the WebSecurityConfigurerAdapter class, which takes an HttpSecurity object as an argument:
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*fMZTsb2sGSoF0V0a7FZcig.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-authorization-configuration/01-72e84863.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Overriding Method configure(HttpSecurity) from WebSecurityConfigurerAdapter
 </center></figcaption>
 </figure>
@@ -149,7 +149,7 @@ protected void configure(HttpSecurity http) throws Exception {
 So, if we configure our authorization to allow only those with the “ADMIN” role access to the root path, when we start our application and log in with the credentials of a user with the role “USER”, we’ll receive the Whitelabel Error Page with the status code 403 signaling that the path is forbidden.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*ZGAWmfxH_jIOM4Z4w9oFDw.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-authorization-configuration/02-48ece96c.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Error Page for a Forbidden Path
 </center></figcaption>
 </figure>
@@ -157,7 +157,7 @@ So, if we configure our authorization to allow only those with the “ADMIN” r
 But what if we want to log out of the app in order to log in with a different user? Have we supplied a link to a logout page? Fortunately, Spring Security takes care of the logout page as well, as it did in case of a login page. A “/logout” endpoint has already been defined. It will prompt us for confirmation before gracefully logging us out.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*9kfQrQGIxcPG_hQf_HurOA.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-authorization-configuration/03-20a525ba.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Spring Security Logout Page
 </center></figcaption>
 </figure>
@@ -165,7 +165,7 @@ But what if we want to log out of the app in order to log in with a different us
 We can visit the root path and receive a greeting message when we log in with the user who has the role “ADMIN".
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*9kfQrQGIxcPG_hQf_HurOA.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-authorization-configuration/03-20a525ba.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Greeting message when logging in with the user who has the role “ADMIN”
 </center></figcaption>
 </figure>

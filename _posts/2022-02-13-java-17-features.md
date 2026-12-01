@@ -296,7 +296,7 @@ public class TextBlock {
 ```
 
 <figure>
-  <img src="https://i.imgur.com/iPKxGbG.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/java-17-features/01-4cdf3743.png" alt="Trulli" style="width:100%">
   <figcaption><center>Output after running TextBlock
 </center></figcaption>
 </figure>
@@ -314,7 +314,7 @@ String text = """
 ```
 
 <figure>
-  <img src="https://i.imgur.com/iPKxGbG.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/java-17-features/01-4cdf3743.png" alt="Trulli" style="width:100%">
   <figcaption><center>Output after running TextBlock
 </center></figcaption>
 </figure>
@@ -332,7 +332,7 @@ String text = String.format("""
 ```
 
 <figure>
-  <img src="https://i.imgur.com/DwJr2Kf.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/java-17-features/02-2a394bbb.png" alt="Trulli" style="width:100%">
   <figcaption><center>Output after running TextBlock
 </center></figcaption>
 </figure>

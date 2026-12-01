@@ -13,7 +13,7 @@ related_articles:
 ---
 
 <figure>
-    <img src="https://i.imgur.com/GSfq3xf.png" alt="Spring Boot Security 6, OAuth 2 and Angular 17" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/auth-with-sb-via-multiple-identity-providers-1/01-00b1eb22.png" alt="Spring Boot Security 6, OAuth 2 and Angular 17" style="width:100%">
 </figure>
 
 Navigating through intricate business requirements often leads to unique challenges, as was the case with a recent project of mine. The task at hand? I needed to create a signup process (backend + frontend) allowing users to register either with traditional email and password or through social login options like Google, Twitter, LinkedIn, GitHub, and Facebook.
@@ -31,7 +31,7 @@ I’ll be breaking down this process into separate blog posts to ensure each ste
 Start a new project with Spring Initializr in intelliJ or [start.spring.io](https://start.spring.io/). I will be using Java 17 and Maven as my dependency manager:
 
 <figure>
-    <img src="https://i.imgur.com/N8Kr5J8.png" alt="New Project Configuration" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/auth-with-sb-via-multiple-identity-providers-1/02-3570bbd3.png" alt="New Project Configuration" style="width:100%">
     <figcaption style="text-align: center;">
         New project configuration<br>
     </figcaption>
@@ -40,7 +40,7 @@ Start a new project with Spring Initializr in intelliJ or [start.spring.io](http
 Add the following dependencies to the project:
 
 <figure>
-    <img src="https://i.imgur.com/A4vcwIv.png" alt="Adding dependencies to the project" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/auth-with-sb-via-multiple-identity-providers-1/03-849691c2.png" alt="Adding dependencies to the project" style="width:100%">
     <figcaption style="text-align: center;">
         Adding dependencies to the project<br>
     </figcaption>
@@ -1395,7 +1395,7 @@ public class SecurityConfig {
 Currently, if you attempt to run the application, you’ll encounter the following error:44
 
 <figure>
-    <img src="https://i.imgur.com/YidJN7d.png" alt="Expected error on application startup" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/auth-with-sb-via-multiple-identity-providers-1/04-87390403.png" alt="Expected error on application startup" style="width:100%">
     <figcaption style="text-align: center;">
         Expected error on application startup<br>
     </figcaption>

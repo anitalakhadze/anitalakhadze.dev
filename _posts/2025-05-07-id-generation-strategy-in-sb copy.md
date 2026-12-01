@@ -16,11 +16,11 @@ When might we need @Id generation strategy in Spring Boot?
 
 If we are using Spring Boot Data JPA and have `@Entity` models in our application, we need to have an id field of some kind in the model and `@Id` annotation added to it, otherwise the IDE will complain as there will be no primary key for the entity _(even if you have a field named_ `_id_`_)_.
 
-![IDE complaining as we have not defined a primary key](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Rl4-V8SIFASj4-gG6vni4g.png)
+![IDE complaining as we have not defined a primary key](https://media.anitalakhadze.dev/posts/id-generation-strategy-in-sb-copy/01-6d3732a9.webp)
 
 As you may notice, errors are gone as soon as we add `@Id` annotation from `jakarta.persistence` package to the field, and we are not required to specify the ID generation strategy.
 
-![IDE does not display any more errors after marking the field as a primary key](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*3mGIawTfxa8y2cFoHKiVJA.png)
+![IDE does not display any more errors after marking the field as a primary key](https://media.anitalakhadze.dev/posts/id-generation-strategy-in-sb-copy/02-d6ce6844.webp)
 
 That’s because, if no specific strategy is provided, Spring Data JPA automatically applies `GenerationType.AUTO`. But, we might want to take a look at the available options.
 

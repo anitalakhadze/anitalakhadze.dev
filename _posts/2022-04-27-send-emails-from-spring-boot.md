@@ -27,7 +27,7 @@ The link to the source code repository will be added at the end of this tutorial
 Create a new project with Spring Initializr. I will be using Java 17 and Maven, but you can choose whichever setup configuration works for you.
 
 <figure>
-  <img src="https://i.imgur.com/8TlOOJT.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/send-emails-from-spring-boot/01-e893ce52.png" alt="Trulli" style="width:100%">
   <figcaption><center>Creating a new Spring Boot Maven project with Spring Initializr
 </center></figcaption>
 </figure>
@@ -35,7 +35,7 @@ Create a new project with Spring Initializr. I will be using Java 17 and Maven, 
 Add Java Mail Sender and Lombok dependencies to the project. These are enough for demonstration purposes, as we are not going to build anything really complex.
 
 <figure>
-  <img src="https://i.imgur.com/3P8Xy3w.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/send-emails-from-spring-boot/02-f03b3d99.png" alt="Trulli" style="width:100%">
   <figcaption><center>Adding Java Mail Sender and Lombok dependencies to the project
 </center></figcaption>
 </figure>
@@ -216,7 +216,7 @@ public class MailSenderDemoAppApplication {
 After you start the application, everything should run smoothly. However, if you are experiencing troubles while sending mail with an error like “Authentication Failed”:
 
 <figure>
-  <img src="https://i.imgur.com/PeoqwUN.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/send-emails-from-spring-boot/03-cb8bdc7e.png" alt="Trulli" style="width:100%">
   <figcaption><center>Getting MailAuthenticationException
 </center></figcaption>
 </figure>
@@ -224,7 +224,7 @@ After you start the application, everything should run smoothly. However, if you
 you may want to check your Gmail account security settings and turn on the less secure app access. This is not approved for general usage, of course, we are doing this only for demonstration purposes:
 
 <figure>
-  <img src="https://i.imgur.com/srkmNNB.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/send-emails-from-spring-boot/04-5f91579b.png" alt="Trulli" style="width:100%">
   <figcaption><center>Gmail account setting for enabling less secure app access
 </center></figcaption>
 </figure>
@@ -232,7 +232,7 @@ you may want to check your Gmail account security settings and turn on the less 
 After having modified that setting, you can see that the mail was successfully sent from the console output:
 
 <figure>
-  <img src="https://i.imgur.com/AO3Lc3I.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/send-emails-from-spring-boot/05-48beed2c.png" alt="Trulli" style="width:100%">
   <figcaption><center>Console output after successfully sending the mail
 </center></figcaption>
 </figure>

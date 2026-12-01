@@ -30,7 +30,7 @@ We will use Maven as our build tool for this project. You can skip this part if 
 You can find the path to Maven in the plugins folder in your IntelliJ directory under Program Files (if you’re using Windows like me). After that, go to System Properties and choose Environment Variables:
 
 <figure>
-  <img src="https://i.imgur.com/gHLsTWY.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/01-7306fbff.png" alt="Trulli" style="width:100%">
   <figcaption><center>System Properties Menu
 </center></figcaption>
 </figure>
@@ -38,7 +38,7 @@ You can find the path to Maven in the plugins folder in your IntelliJ directory 
 Then, in system variables, add a new variable:
 
 <figure>
-  <img src="https://i.imgur.com/7PWKu5f.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/02-10cd137d.png" alt="Trulli" style="width:100%">
   <figcaption><center>Adding MAVEN_HOME to environment variables
 </center></figcaption>
 </figure>
@@ -52,7 +52,7 @@ mvn -v
 It will look something like this:
 
 <figure>
-  <img src="https://i.imgur.com/8FT4yFn.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/03-37d11cb8.png" alt="Trulli" style="width:100%">
   <figcaption><center>Checking Maven version
 </center></figcaption>
 </figure>
@@ -71,7 +71,7 @@ mvn archetype:generate -DgroupId=com.anita.practice -DartifactId=anitaservices -
 The successful generation process will look like this:
 
 <figure>
-  <img src="https://i.imgur.com/ALbHRmM.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/04-20d37a1b.png" alt="Trulli" style="width:100%">
   <figcaption><center>Successful generation of Maven project
 </center></figcaption>
 </figure>
@@ -85,7 +85,7 @@ tree
 It will be similar to this:
 
 <figure>
-  <img src="https://i.imgur.com/3KK78Co.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/05-7fb00679.png" alt="Trulli" style="width:100%">
   <figcaption><center>Parent project structure
 </center></figcaption>
 </figure>
@@ -98,7 +98,7 @@ This is a standard Maven project, as you can see. Let’s get started by opening
 You are free to use any Java LTS version as long as it is compatible with our tutorial. I’m using Java 17 and the following is the structure of my project:
 
 <figure>
-  <img src="https://i.imgur.com/vihG4vM.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/06-9e4c4088.png" alt="Trulli" style="width:100%">
   <figcaption><center>Project structure
 </center></figcaption>
 </figure>
@@ -207,7 +207,7 @@ After that, let’s add a plugin for building artifacts.
 Reload the file after modifications, and you’ll notice that all of the mandatory subproject dependencies have been added to the parent module dependencies:
 
 <figure>
-  <img src="https://i.imgur.com/orhdD6q.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/07-3c50328e.png" alt="Trulli" style="width:100%">
   <figcaption><center>Parent module dependencies
 </center></figcaption>
 </figure>
@@ -222,7 +222,7 @@ Now that we’ve completed the fundamental architecture, we can start thinking a
 Let’s start by creating a separate module in the parent folder:
 
 <figure>
-  <img src="https://i.imgur.com/ymD7aBG.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/08-c3fa32b8.png" alt="Trulli" style="width:100%">
   <figcaption><center>Creating a separate module for Student microservice
 </center></figcaption>
 </figure>
@@ -230,7 +230,7 @@ Let’s start by creating a separate module in the parent folder:
 By naming the module on the following page, you’re essentially naming the microservice. The groupId for this module is the same as the parent’s, but the artifactId is different, as you can see in the Artifact Coordinates:
 
 <figure>
-  <img src="https://i.imgur.com/ZN66oND.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/09-54ef0b38.png" alt="Trulli" style="width:100%">
   <figcaption><center>Artifact coordinates of the Student microservice
 </center></figcaption>
 </figure>
@@ -238,7 +238,7 @@ By naming the module on the following page, you’re essentially naming the micr
 After you click Finish, a new folder will appear in your project. You’ll also see the newly added modules section if you open the parent pom.xml file:
 
 <figure>
-  <img src="https://i.imgur.com/Zd5GFhj.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/10-307616f4.png" alt="Trulli" style="width:100%">
   <figcaption><center>Modules section in the parent module’s pom.xml file
 </center></figcaption>
 </figure>
@@ -246,7 +246,7 @@ After you click Finish, a new folder will appear in your project. You’ll also 
 When you open the student folder, you’ll notice that it’s structured precisely like a standard Maven project. There is also a parent section in the student’s pom.xml file:
 
 <figure>
-  <img src="https://i.imgur.com/NCCg2yr.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/11-1e4c2eba.png" alt="Trulli" style="width:100%">
   <figcaption><center>Parent section in the module’s pom.xml file
 </center></figcaption>
 </figure>
@@ -265,7 +265,7 @@ In this module, we’ll need a RESTful web service. We’ll add a web dependency
 If you click this little symbol next to the dependencies section
 
 <figure>
-  <img src="https://i.imgur.com/9t7ald9.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/12-3cea512d.png" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
@@ -273,7 +273,7 @@ If you click this little symbol next to the dependencies section
 it will navigate you to spring boot dependencies of version 2.5.7
 
 <figure>
-  <img src="https://i.imgur.com/8Tr7ZVv.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/13-bdd5c478.png" alt="Trulli" style="width:100%">
   <figcaption><center>Spring Boot dependencies according to the version specified in the parent’s pom.xml file
 </center></figcaption>
 </figure>
@@ -283,7 +283,7 @@ This web dependency is derived from the spring boot dependencies mentioned in th
 Create a new package inside the java folder of the project and create a StudentApplication class there:
 
 <figure>
-  <img src="https://i.imgur.com/UDVyjFc.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/14-6b255728.png" alt="Trulli" style="width:100%">
   <figcaption><center>StudentApplication main class
 </center></figcaption>
 </figure>
@@ -320,7 +320,7 @@ spring:
 Now if you check your Maven section in the IDE, you will see that it contains actions for our new module too:
 
 <figure>
-  <img src="https://i.imgur.com/WFCcdBm.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/15-33b195f9.png" alt="Trulli" style="width:100%">
   <figcaption><center>Maven section contains student module with its own dependencies
 </center></figcaption>
 </figure>
@@ -330,7 +330,7 @@ Web dependency is only included in the student module, as intended and test and 
 You can also create a custom banner for your module, which is pretty crazy, right? Go to [this website](https://devops.datenkollektiv.de/banner.txt/index.html) and copy the banner from there:
 
 <figure>
-  <img src="https://i.imgur.com/hUnCkYr.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/16-024df566.png" alt="Trulli" style="width:100%">
   <figcaption><center>Creating a custom banner for a Spring Boot application
 </center></figcaption>
 </figure>
@@ -338,7 +338,7 @@ You can also create a custom banner for your module, which is pretty crazy, righ
 Go back, create a banner.txt file in the resources folder and paste that in. Spring Boot will automatically pick that up for you.
 
 <figure>
-  <img src="https://i.imgur.com/ci3M1J9.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/17-b0b61ddb.png" alt="Trulli" style="width:100%">
   <figcaption><center>Adding banner.txt to the resources folder
 </center></figcaption>
 </figure>
@@ -346,7 +346,7 @@ Go back, create a banner.txt file in the resources folder and paste that in. Spr
 Now if you run the StudentApplication, you will see that the app will start with the specified custom banner:
 
 <figure>
-  <img src="https://i.imgur.com/2PsXmS1.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/18-1d6bb81f.png" alt="Trulli" style="width:100%">
   <figcaption><center>Application has successfully started with the custom banner
 </center></figcaption>
 </figure>
@@ -496,7 +496,7 @@ docker compose ps
 and you will see that we have two containers running — Postgres on port 5432 and pgAdmin on port 5050 talking to each other through the shared network.
 
 <figure>
-  <img src="https://i.imgur.com/5ei8QWk.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/19-4c02247c.png" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
@@ -504,7 +504,7 @@ and you will see that we have two containers running — Postgres on port 5432 a
 You can navigate to the URL HTTP://localhost:5050 in the browser and if you see something like this, congratulations, you have successfully started the docker processes:
 
 <figure>
-  <img src="https://i.imgur.com/7D4LAIs.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/20-6ed15228.png" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
@@ -515,7 +515,7 @@ You can navigate to the URL HTTP://localhost:5050 in the browser and if you see 
 Let’s create a new server. As we’re connecting from one container to another, the host is Postgres. The network has been defined in the config file. Give a name to this server and fill in the connection properties with your credentials like this:
 
 <figure>
-  <img src="https://i.imgur.com/T17Az8r.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/21-e5b2dc8c.png" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
@@ -559,7 +559,7 @@ The data source key, username, URL, and password are all present. Since our appl
 As our database’s name is student, let’s make a database with that name:
 
 <figure>
-  <img src="https://i.imgur.com/ueNhc2V.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/22-d3854172.png" alt="Trulli" style="width:100%">
   <figcaption><center>Database "student" has been created
 </center></figcaption>
 </figure>
@@ -653,7 +653,7 @@ public record StudentService(StudentRepository studentRepository) {
 Restart the application to apply changes. If you check pgAdmin, you will see the newly added table and sequence:
 
 <figure>
-  <img src="https://i.imgur.com/MWpWRBd.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/23-4b234985.png" alt="Trulli" style="width:100%">
   <figcaption><center>Table and sequence have been added to the database
 </center></figcaption>
 </figure>
@@ -661,7 +661,7 @@ Restart the application to apply changes. If you check pgAdmin, you will see the
 The table, however, is currently empty. You can use Postman to submit a POST request to our API and check if we can save a Student:
 
 <figure>
-  <img src="https://i.imgur.com/8cLcrFQ.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/24-5ccd1d6c.png" alt="Trulli" style="width:100%">
   <figcaption><center>Postman POST request to the API
 </center></figcaption>
 </figure>
@@ -669,7 +669,7 @@ The table, however, is currently empty. You can use Postman to submit a POST req
 Let’s run a query against our table to see what we get:
 
 <figure>
-  <img src="https://i.imgur.com/cIYSapH.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/microservices-1/25-d6352979.png" alt="Trulli" style="width:100%">
   <figcaption><center>Querying the table to see if the student has been added
 </center></figcaption>
 </figure>

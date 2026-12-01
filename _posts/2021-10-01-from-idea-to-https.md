@@ -17,7 +17,7 @@ related_articles:
 With web development, the hardest part is the beginning. I’ve had had many sleepless nights, sitting in front of a laptop just wondering, why doesn’t this website want to work? While sites like Stack Overflow are absolutely amazing, no website I’m aware of contains an up-to-date end-to-end tutorial for creating a website. So, I decided to make a small guide for the lost souls just like my younger self. I present to you the definitive 2021 guide to creating a website from scratch with java and google cloud, for free (sadly, creating the custom www.yourname.com domain isn’t included… yet!).
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/0*PYh0P_a2MHOspJqJ" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/from-idea-to-https/01-16934ecf.webp" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
@@ -50,7 +50,7 @@ To initialize the project:
 1. Navigate to https://start.spring.io. This service pulls in all the dependencies you need for an application and does most of the setup for you. An even easier alternative would be to open your IntelliJ new project window, select Spring Initializr in the list, and bootstrap your project right away.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*Za1LdpRJF7jVxe5JcXOHrQ.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/from-idea-to-https/02-b4e983f7.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Spring Initializr Integration into IntelliJ
 </center></figcaption>
 </figure>
@@ -60,7 +60,7 @@ To initialize the project:
 3. Select Spring Web from Dependencies and generate your brand-new application.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*XFBuhI0lYPfMmZ9Fn33vaA.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/from-idea-to-https/03-e545450b.webp" alt="Trulli" style="width:100%">
   <figcaption><center>All the necessary dependencies are in one place
 </center></figcaption>
 </figure>
@@ -101,7 +101,7 @@ server.port=8081 # or any other port you want
 The last step in this section would be to build the application via the Maven or Gradle assistant tool to produce an executable jar file.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:640/format:webp/1*0z3zYIpoqzzEiJFuqBgsAg.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/from-idea-to-https/04-c256a8bd.webp" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>

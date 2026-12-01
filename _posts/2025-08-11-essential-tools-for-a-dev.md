@@ -11,7 +11,7 @@ related_articles:
     url: /springai-featuring-ollama/
 ---
 
-![An illustration of me working, created by Elene Chekurishvili (check out her other awesome works here)](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*kKTcOHl3cm6w6ANbp6sqFw.jpeg)
+![An illustration of me working, created by Elene Chekurishvili (check out her other awesome works here)](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/01-b2fb2f49.webp)
 
 These types of blogs are always interesting to me because it’s important to understand what other people find to be the most helpful and comfortable tools to work with on a daily basis.
 
@@ -28,23 +28,23 @@ There are many features that make it stand out from the rest of the browsers for
 
 *   **Vertical tabs to maintain a clear view of your work**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*ywtYB7FL05IPT7BS7zagPQ.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/02-d0394ade.gif)
 
 *   **Favorites to pin your most frequently used pages right there**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*wbu5dZ_Xpl4x8YDrQ1VF2A.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/03-5e56f272.gif)
 
 *   **Spaces to keep your browser clean and uncluttered**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*_kcUcTiKKenUG4O0quwCBw.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/04-3f790e11.gif)
 
 *   **Extensive customization options and a stunning, aesthetic UI**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*KiBfXFzmIoozssp37eVWqw.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/05-bf87cb8b.gif)
 
 *   **Personalized approach from the team and regular updates**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*aW3-aMCgqph1hQ_JZ2yAmQ.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/06-f711318d.gif)
 
 In most cases, browsers for us are just a means to an end — to reach our favorite web pages. But in this case, I believe it’s an end in itself and satisfying to use even on its own.
 
@@ -59,15 +59,15 @@ While the Ultimate version is packed with advanced features, the Community versi
 
 *   **Intelligent code completion to help finish the sentences you’ve started**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*WRZvuuWcMN-VmnA1ZKaB3g.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/07-bc4467b7.gif)
 
 *   **Seamless integration with Git and build tools**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*fvNlTYqihK3k8qeHAIh8aw.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/08-7071492f.gif)
 
 *   **Helpful resources to learn IDE features and become a pro user**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*vjJ_YTgfEuOIMgMfVtqmFA.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/09-8a8f2671.gif)
 
 Frequent updates, a responsive development team that addresses issues quickly, and the cleanest, most functional interface I’ve ever seen in any IDE are just a few reasons why IntelliJ IDEA stands out.
 
@@ -82,19 +82,19 @@ Not much time has passed since I discovered [**Warp**](https://app.warp.dev/refe
 
 *   **UI customization options to help you feel comfortable**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*F6_TJug5treos7YiMwXGQQ.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/10-a55217e8.gif)
 
 *   **Natural language detection to make describing what you need much easier**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*mU8EpPeajY8_ysBMaZPaGw.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/11-1a17e379.gif)
 
 *   **Turning commands into workflows so you never have to repeat the same task twice**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*UHkAANQPjIFPLxMcvGcCTQ.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/12-f135e04b.gif)
 
 *   **Memorizing previous commands so you never forget what you need**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*9ASkndqhDeOATeUcGDp12Q.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/13-826af3f6.gif)
 
 Currently, it’s only available for Linux and Mac users, but don’t you worry, you can join the Windows waitlist.
 
@@ -109,23 +109,23 @@ Some of my personal daily go-tos are:
 
 *   **Response history to go back in time and find that elusive response**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*G_FM3i-OpbReMsUSX0g-fA.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/14-b4378405.gif)
 
 *   **Request format conversion to seamlessly switch between formats**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*5RLFw29hchrjdAuuxk37NA.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/15-d9de7585.gif)
 
 *   **Scripts to automate repetitive tasks or transform your data**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*CaiZoJciaLghesJz7Ps71w.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/16-4a880072.gif)
 
 *   **Collections to organize and manage your requests efficiently**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*mkRUbd2z0BnYoM4eVCFocQ.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/17-becce167.gif)
 
 *   **Comments to add notes and keep track of important details**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*d_eRR45VI1FPqclCxSdOkA.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/18-e9321312.gif)
 
 This is just a humble list of beginner-friendly features. Check out sharing collections, synchronizing workspaces, and much more for yourself.
 
@@ -138,23 +138,23 @@ Even though you can find most features online on separate pages by Googling them
 
 *   **JWT decoder/encoder**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*_acDxybUksA6fP15mmQfPg.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/19-f5b80267.gif)
 
 *   **Hash generator**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*WJRjEko7NWkOrW4cUYSHWA.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/20-62685c72.gif)
 
 *   **UUID generator**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*akiydWiA3wmsP9q_BxvbGw.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/21-dc05f486.gif)
 
 *   **Lorem ipsum generator**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*QOCAxLWacyuVPJmSH97Exg.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/22-f3c6d8f8.gif)
 
 *   **Text diff**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*BM-Auix0_OsSNWF6W2EJDA.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/23-8a7a587f.gif)
 
 I mean, you can see the long list of features above. It’s like a Swiss Army knife for developers and definitely worth exploring.
 
@@ -165,15 +165,15 @@ Notion
 
 *   **Clear separation of pages to keep your space organized**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*c9YsKIeZme4_HORLqlG3hg.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/24-78358891.gif)
 
 *   **Endless formatting options to better express yourself**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*JRR1pp9P8XL6x30qEJTf5Q.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/25-156a811d.gif)
 
 *   **AI support, of course**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*E7SRO8oe8mdhQWOe0yYCYQ.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/26-26a02c89.gif)
 
 Whether it’s a simple aesthetic to-do list, notes, or high-level research, I believe this versatile app can be used in any way.
 
@@ -186,18 +186,18 @@ I believe a good clipboard manager is essential for all users. I constantly need
 
 *   **Preserving not only text but screenshots too, because you never know**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*am_WXqKnzPGNF_46Q78hZw.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/27-76eaccc9.gif)
 
 *   **Various customization options to make it fit your needs**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Msp_gUHgtoKsOCIbJLK5Yw.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/28-198df35b.gif)
 
 As the name suggests, Maccy is for Mac users. However, I can also recommend alternatives for other systems that I have used and loved: [**Diodon**](https://wiki.ubuntu.com/Diodon) _(for Linux)_ and [**Ditto**](https://ditto-cp.sourceforge.io/) _(for Windows)_.
 
 Flameshot
 ---------
 
-![Image source: Flameshot’s official web page](https://miro.medium.com/v2/resize:fit:1400/format:webp/0*84EVS2Jt7VRu4_S5.jpg)
+![Image source: Flameshot’s official web page](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/29-f9cd32e9.webp)
 
 This [**open-source screenshot software**](https://flameshot.org/) is my absolute favorite. I’ve tried many similar tools, but none have been as comfortable to use.
 
@@ -205,11 +205,11 @@ I even remember that on my Linux machine, the shortcut to launch the tool stoppe
 
 *   **In-app screenshot editing because you gotta highlight your ideas**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*x7IEzaXHRP5gUL4CrPym-w.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/30-ce129b6e.gif)
 
 *   **Highly customizable to help you express**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1156/format:webp/1*4b_r-Hno4RtzML2Rq1D8MQ.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/31-c3721ba1.gif)
 
 If you haven’t used it before, now is the perfect time to give it a try!
 
@@ -220,27 +220,27 @@ When it comes to communication, [**Slack**](https://slack.com/) is my go-to app 
 
 *   **Channels to organize conversations and keep discussions focused**
 
-![Image source: Slack’s official web page](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*9N-fbE3115VoLRuLzTz4Fw.png)
+![Image source: Slack’s official web page](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/32-4d100fa3.webp)
 
 *   **Messaging to communicate instantly and keep everyone in the loop**
 
-![Image source: Slack’s official web page](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Z6aRT3GCOcBRaQjFdBG-9g.png)
+![Image source: Slack’s official web page](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/33-a5731326.webp)
 
 *   **Multiple emoji reactions to add some fun (very important!)**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/0*hx8qW2RrmeogFthl.png)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/34-533a6cc0.webp)
 
 *   **Seamless integration with apps to keep everything connected**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*z4ya6LFnDvs-FjLwzm429g.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/35-fedc4107.gif)
 
 *   **Huddles for spontaneous voice (and not only) conversations**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*riB-QqqwKS_ZEkRgZC8Myw.png)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/36-52ae7be9.webp)
 
 *   **Predefined or custom themes to personalize your workspace and match your style**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*QHQl_90Tc8sUaSm5ukNhzw.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/37-421eb913.gif)
 
 Slack is simple and comfortable, giving off cozy, warm vibes, and in my opinion, it even helps foster a friendly and inclusive atmosphere within the team. So, if your company hasn’t adopted it yet, give it a pitch!
 
@@ -251,11 +251,11 @@ Spotify
 
 *   **Daily mixes to give you a perfect blend of your favorite tracks**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/0*60eJVm5aHkdESmTM.jpg)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/38-84155bb1.webp)
 
 *   **Powerful search by genre to quickly find the perfect tracks for any mood**
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*Yb1TXq4pX5NdJWfB9KYxaQ.gif)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-tools-for-a-dev/39-ba040cdb.gif)
 
 Shared jams, recommended stations, favorite artists, popular radios and much more— there’s a lot to discover and enjoy depending on your mood.
 

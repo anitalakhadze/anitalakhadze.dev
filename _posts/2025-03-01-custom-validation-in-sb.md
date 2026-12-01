@@ -12,7 +12,7 @@ related_articles:
     url: /id-generation-strategy-in-sb-copy/
 ---
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*oQaTrb-L0a9xY6rPTL6TvQ.jpeg)
+![captionless image](https://media.anitalakhadze.dev/posts/custom-validation-in-sb/01-28076206.webp)
 
 Validation is something we deal with all the time as developers. Probably any of us has added `@NotNull`, `@Min`, `@Max` or such on properties multiple times. But what do you do when the built-in options aren’t enough?
 
@@ -190,7 +190,7 @@ Most frequent possible values include:
 
 Fun fact: our famous `**@SpringBootApplication**` is defined as a `**TYPE**`**,** combining several annotations under the hood:
 
-![@SpringBootApplication annotation structure](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*WzRfnASpLQzCuQmhKPmnGA.png)
+![@SpringBootApplication annotation structure](https://media.anitalakhadze.dev/posts/custom-validation-in-sb/02-7ecf6d57.webp)
 
 ### **🔵 @Retention**
 
@@ -198,7 +198,7 @@ The **@Retention** annotation specifies how long the annotation should be retain
 
 Various policies are already well documented in the source code:
 
-![Potential values for @Retention annotation](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*MjxFlHBPhWmd00sKT0H2gA.png)
+![Potential values for @Retention annotation](https://media.anitalakhadze.dev/posts/custom-validation-in-sb/03-0af592d6.webp)
 
 • `**SOURCE**` - Useful for annotations used solely by code-generation tools or IDEs.
 
@@ -421,7 +421,7 @@ public class Event {
 
 The spec is vendor-agnostic, so you can switch providers without changing code. In Spring Boot, Hibernate Validator is auto-configured when you add the `**spring-boot-starter-validation**` dependency, making it incredibly easy to get started.
 
-![Hibernate Validator implementation for @Length annotation](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*7GW_Bm84C4Ai8T-cMHOoaQ.png)
+![Hibernate Validator implementation for @Length annotation](https://media.anitalakhadze.dev/posts/custom-validation-in-sb/04-98afeaba.webp)
 
 ### 🟡 You can replace Hibernate Validator in Spring Boot
 

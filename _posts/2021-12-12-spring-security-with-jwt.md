@@ -312,7 +312,7 @@ public class SecurityConfiguration extends WebSecurityConfigurerAdapter {
 Once we start the application and log in to it, we can actually see some data coming from the database:
 
 <figure>
-  <img src="https://i.imgur.com/JkUhfKS.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-with-jwt/01-799ce49c.png" alt="Trulli" style="width:100%">
   <figcaption><center>Fetching list of users after login
 </center></figcaption>
 </figure>
@@ -495,7 +495,7 @@ public class SecurityConfiguration extends WebSecurityConfigurerAdapter {
 My API client of choice is Postman, but you may use anything you like. We must enter our credentials as x-www-form-urlencoded values in the body and then browse to http://localhost:8080/login using a POST request. The access token value will be received in headers as intended.
 
 <figure>
-  <img src="https://i.imgur.com/0luPwL3.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-with-jwt/02-34998e9f.png" alt="Trulli" style="width:100%">
   <figcaption><center>Testing the login with Postman
 </center></figcaption>
 </figure>
@@ -503,7 +503,7 @@ My API client of choice is Postman, but you may use anything you like. We must e
 We can go to [jwt.io](https://jwt.io/) and double-check the value to ensure that the received token has all of the information we require:
 
 <figure>
-  <img src="https://i.imgur.com/nuhekuV.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-with-jwt/03-b073da0d.png" alt="Trulli" style="width:100%">
   <figcaption><center>Checking the token information on jwt.io
 </center></figcaption>
 </figure>
@@ -533,7 +533,7 @@ protected void successfulAuthentication(HttpServletRequest request, HttpServletR
 After restarting the application and testing again, we now receive the JWT right in the response body:
 
 <figure>
-  <img src="https://i.imgur.com/SPPFleJ.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-with-jwt/04-3e7352e1.png" alt="Trulli" style="width:100%">
   <figcaption><center>Testing the login with Postman
 </center></figcaption>
 </figure>
@@ -623,7 +623,7 @@ protected void configure(HttpSecurity http) throws Exception {
 The authentication and authorization filters are now available. Let’s test the outcomes by refreshing the application. If we try to access any resource without providing any authorization information, we will receive the following error response:
 
 <figure>
-  <img src="https://i.imgur.com/155bLWi.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-with-jwt/05-fdb3616a.png" alt="Trulli" style="width:100%">
   <figcaption><center>Error response when no authorization header sent
 </center></figcaption>
 </figure>
@@ -631,7 +631,7 @@ The authentication and authorization filters are now available. Let’s test the
 Even if we try to submit an authorization header with a random string attached to “Bearer ”, the library will respond with an error message:
 
 <figure>
-  <img src="https://i.imgur.com/45vz9Ry.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-with-jwt/06-602805dd.png" alt="Trulli" style="width:100%">
   <figcaption><center>Error message when an incorrect authorization header is sent
 </center></figcaption>
 </figure>
@@ -639,7 +639,7 @@ Even if we try to submit an authorization header with a random string attached t
 If we submit the request with a valid JWT value in the authorization header, we will get the following response as expected:
 
 <figure>
-  <img src="https://i.imgur.com/Y5c8jSd.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-with-jwt/07-79ed0bdb.png" alt="Trulli" style="width:100%">
   <figcaption><center>Response when a valid authorization header is sent
 </center></figcaption>
 </figure>

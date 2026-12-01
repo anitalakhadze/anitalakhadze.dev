@@ -27,7 +27,7 @@ The link to the source code repository will be added at the end of this tutorial
 Create a basic Java project in your preferred IDE to get things started. For this tutorial, I’ll be managing my dependencies with Maven, but Gradle is also an option.
 
 <figure>
-  <img src="https://i.imgur.com/wWg1OMl.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/apachepdfbox-demo/01-d6233568.png" alt="Trulli" style="width:100%">
   <figcaption><center>Setting up a Maven project in IntelliJ IDEA.
 </center></figcaption>
 </figure>
@@ -115,7 +115,7 @@ public class WriteText {
 When you run this simple program, the PDF it created will appear right away in the resources folder:
 
 <figure>
-  <img src="https://i.imgur.com/zdc3Pnw.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/apachepdfbox-demo/02-a46c7cfb.png" alt="Trulli" style="width:100%">
   <figcaption><center>WriteText program execution result
 </center></figcaption>
 </figure>  
@@ -149,7 +149,7 @@ Here we loaded the PDF document we created in the first section and logged the s
 The program shows the following results after the execution:
 
 <figure>
-  <img src="https://i.imgur.com/4kH5COg.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/apachepdfbox-demo/03-9729a1b5.png" alt="Trulli" style="width:100%">
   <figcaption><center>ReadText program execution result
 </center></figcaption>
 </figure>
@@ -191,7 +191,7 @@ In this example, we loaded an image from a directory, created a new PDF document
 Successful execution of the program will give you a similar result:
 
 <figure>
-  <img src="https://i.imgur.com/bAYD4VM.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/apachepdfbox-demo/04-8f6993e0.png" alt="Trulli" style="width:100%">
   <figcaption><center>CreateImage program execution result
 </center></figcaption>
 </figure>
@@ -232,7 +232,7 @@ public class DocumentInformation {
 The example creates some document information metadata. The information can be seen in the properties of the PDF document in a PDF viewer.
 
 <figure>
-  <img src="https://i.imgur.com/Wf3sK3m.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/apachepdfbox-demo/05-40cf7644.png" alt="Trulli" style="width:100%">
   <figcaption><center>Document properties of the doc_inf.pdf
 </center></figcaption>
 </figure>

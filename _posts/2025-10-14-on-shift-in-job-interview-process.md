@@ -21,7 +21,7 @@ AI has completely changed the landscape, and there’s hardly an area it hasn’
 The latest [**Talent Trends Report from Ashby**](https://www.ashbyhq.com/talent-trends-report/reports/2023-recruiter-productivity-trends-report#the-number-of-interview-events-for-technical-&-business-roles-has-remained-largely-stable-) shows that the average number of applications per role has tripled since 2021:
 
 <figure>
-    <img src="https://i.imgur.com/rmGWzD3.png" alt="Average Applications Per Hire (Simplified)" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-shift-in-job-interview-process/01-3131f6a9.png" alt="Average Applications Per Hire (Simplified)" style="width:100%">
     <figcaption style="text-align: center;">
         Average Applications Per Hire (Simplified)<br>
         <small>Source: Talent Trends Report from Ashby, 2025</small>
@@ -33,7 +33,7 @@ Put it simply, the bar to get noticed has gone up. As a result, resumes are poli
 Data from [**Gem's Recruiting Benchmarks Report**](https://www.gem.com/blog/10-takeaways-from-the-2025-recruiting-benchmarks-report) shows that hiring cycles are taking longer, with more interviews required per candidate:
 
 <figure>
-    <img src="https://i.imgur.com/5gn04Vc.png" alt="Average Time to Hire (Days)" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-shift-in-job-interview-process/02-e9dc7f23.png" alt="Average Time to Hire (Days)" style="width:100%">
     <figcaption style="text-align: center;">
         Average Time to Hire (Days)<br>
         <small>Gem's Recruiting Benchmarks Report, 2025</small>

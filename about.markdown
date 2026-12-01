@@ -6,7 +6,7 @@ permalink: /about/
 
 <div class="about-layout">
   <figure class="about-figure">
-    <img src="https://i.imgur.com/jteDezc.jpeg" alt="Anita">
+    <img src="https://media.anitalakhadze.dev/site/anita-about.jpg" alt="Anita">
     <figcaption>At my favorite place in the world</figcaption>
   </figure>
 

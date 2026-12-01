@@ -110,7 +110,7 @@ Deployments can grow the number of replica pods, allow for the controlled releas
 You can use any editor of your choice to create a Deployment. I will be using Visual Studio Code for this. You can easily set it up, then install the Kubernetes extension, which will provide auto completion when creating Deployment for Kubernetes.
 
 <figure>
-  <img src="https://i.imgur.com/QtVMYbo.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-deploying-docker-locally/01-758e5663.png" alt="Trulli" style="width:100%">
   <figcaption><center>Kubernetes extension for Visual Studio Code
 </center></figcaption>
 </figure>
@@ -118,7 +118,7 @@ You can use any editor of your choice to create a Deployment. I will be using Vi
 Go ahead and create deployment.yml somewhere in your file system. Next, we will set up a basic configuration. Type ‘dep’ and let it auto-complete:
 
 <figure>
-  <img src="https://i.imgur.com/LqueOIx.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-deploying-docker-locally/02-9d469165.png" alt="Trulli" style="width:100%">
   <figcaption><center>deployment.yml file
 </center></figcaption>
 </figure>
@@ -126,7 +126,7 @@ Go ahead and create deployment.yml somewhere in your file system. Next, we will 
 It will look something like this:
 
 <figure>
-  <img src="https://i.imgur.com/Rw5zOCS.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-deploying-docker-locally/03-eac16a65.png" alt="Trulli" style="width:100%">
   <figcaption><center>Kubernetes Deployment configuration
 </center></figcaption>
 </figure>
@@ -134,7 +134,7 @@ It will look something like this:
 We will insert the config for the number of replicas, modify the memory spec, container port and replace the image with a public image from my Docker registry — anitalakhadze/spring_hello_world:
 
 <figure>
-  <img src="https://i.imgur.com/2Bf7u33.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-deploying-docker-locally/04-8f95b5d2.png" alt="Trulli" style="width:100%">
   <figcaption><center>Modifying the Kubernetes Deployment
 </center></figcaption>
 </figure>
@@ -142,7 +142,7 @@ We will insert the config for the number of replicas, modify the memory spec, co
 Now what we want to do is to create a service that will allow us to access the pods. You can think of this service as a load balancer. Don’t forget three dashes and type in “serv”:
 
 <figure>
-  <img src="https://i.imgur.com/ww3Ym3x.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-deploying-docker-locally/05-42f38df0.png" alt="Trulli" style="width:100%">
   <figcaption><center>Kubernetes Service configuration
 </center></figcaption>
 </figure>
@@ -150,7 +150,7 @@ Now what we want to do is to create a service that will allow us to access the p
 It will look like the following:
 
 <figure>
-  <img src="https://i.imgur.com/Qg8tTqo.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-deploying-docker-locally/06-c6f5d0a4.png" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
@@ -160,7 +160,7 @@ The 8080 port is the one container will be listening to and 80 is the port of th
 Now the last thing is to change the spec a little bit to expose random ports on both nodes.
 
 <figure>
-  <img src="https://i.imgur.com/3JOVJEK.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-deploying-docker-locally/07-a7e79994.png" alt="Trulli" style="width:100%">
   <figcaption><center>Exposing random ports on both nodes
 </center></figcaption>
 </figure>
@@ -218,7 +218,7 @@ service/myapp created
 ```
 
 <figure>
-  <img src="https://i.imgur.com/SPPFleJ.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-with-jwt/04-3e7352e1.png" alt="Trulli" style="width:100%">
   <figcaption><center>Image from Kubernetes tutorials
 </center></figcaption>
 </figure>
@@ -257,7 +257,7 @@ minikube service myapp
 Give it a second and it will open a web browser window with your application:
 
 <figure>
-  <img src="https://i.imgur.com/q1eMx1R.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-deploying-docker-locally/08-3638e6a0.png" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
@@ -265,7 +265,7 @@ Give it a second and it will open a web browser window with your application:
 You can check the detailed information in the terminal:
 
 <figure>
-  <img src="https://i.imgur.com/IS5xuVJ.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-deploying-docker-locally/09-2860339f.png" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>

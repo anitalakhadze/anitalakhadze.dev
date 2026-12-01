@@ -12,7 +12,7 @@ related_articles:
     url: /software-entropy/
 ---
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*W4OUior5OO-h1lWjQvTcmg.png)
+![captionless image](https://media.anitalakhadze.dev/posts/practices-for-cleaner-code/01-09b9d087.webp)
 
 Writing clean code is crucial for maintaining and scaling any application. This is not just a catchphrase but a fact. Clean code is easy to read, understand, and modify. In my own experience, it has often been more important than quickly wrapping up a solution. Trust me, your teammates (current and future ones) will be forever grateful for your efforts.
 

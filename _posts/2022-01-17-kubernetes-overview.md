@@ -48,7 +48,7 @@ Apps must be packaged in a way that decouples them from particular hosts in orde
 K8s cluster consists of two types of resources: the Control Plane which coordinates the cluster and the Nodes that are the workers running the applications.
 
 <figure>
-  <img src="https://i.imgur.com/cExR5X0.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-overview/01-054974f7.png" alt="Trulli" style="width:100%">
   <figcaption><center>Image from <a href="https://d33wubrfki0l68.cloudfront.net/283cc20bb49089cb2ca54d51b4ac27720c1a7902/34424/docs/tutorials/kubernetes-basics/public/images/module_01_cluster.svg">Kubernetes</a> tutorials
 </center></figcaption>
 </figure>
@@ -76,7 +76,7 @@ Scheduler — watches for new workloads/pods and assigns them to a node based on
 A node is a VM or a physical computer that serves as a worker machine in a Kubernetes cluster. All of the heavy lifting work, such as executing your apps, takes place on the worker node.
 
 <figure>
-  <img src="https://i.imgur.com/8wYAwi6.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-overview/02-2a829aec.png" alt="Trulli" style="width:100%">
   <figcaption><center>Image from <a href="https://d33wubrfki0l68.cloudfront.net/5cb72d407cbe2755e581b6de757e0d81760d5b86/a9df9/docs/tutorials/kubernetes-basics/public/images/module_03_nodes.svg">Kubernetes</a> tutorials
 </center></figcaption>
 </figure>
@@ -97,7 +97,7 @@ A Pod always runs on a Node. One Node can have multiple pods, and the K8s contro
 When we apply a Deployment on K8s, that Deployment will create Pods with containers inside them (as opposed to creating containers directly). Each Pod is tied to the Node where it is scheduled and remains there until termination or deletion.
 
 <figure>
-  <img src="https://i.imgur.com/wJIObzC.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/kubernetes-overview/03-ce00066a.png" alt="Trulli" style="width:100%">
   <figcaption><center>Image from <a href="https://d33wubrfki0l68.cloudfront.net/fe03f68d8ede9815184852ca2a4fd30325e5d15a/98064/docs/tutorials/kubernetes-basics/public/images/module_03_pods.svg">Kubernetes</a> tutorials
 </center></figcaption>
 </figure>

@@ -15,7 +15,7 @@ related_articles:
 We developers may argue about many things - starting with how to name variables *(welcome to the club)* and ending with which language or platform deserves the crown. But hating context switching isn't one of them. That's where we stand together like a united front. We hate it with heart, soul, and all our might. And heaven help anyone who suggests otherwise. 
 
 <figure>
-    <img src="https://substackcdn.com/image/fetch/$s_!smkG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f961a8e-955b-4512-a97f-111f0684c6f7_766x1200.webp" alt="Context switching meme" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-attention-residue/01-5e80ee49.jpg" alt="Context switching meme" style="width:100%">
 </figure>
 
 The usual reason is productivity. We firmly believe that context switching destroys it. 
@@ -23,7 +23,7 @@ The usual reason is productivity. We firmly believe that context switching destr
 A recent poll by [SwissDevJobs on LinkedIn](https://www.linkedin.com/posts/swissdev-jobs_activity-7399394073096224768-yoXE?utm_source=share&utm_medium=member_desktop&rcm=ACoAABudhzIBv4c2ndxfpisiLNMobRmI7lfBrK4) captured that sentiment perfectly. "Constant context switching" topped the list of productivity killers. No surprise there. I jumped at it myself without hesitation and felt really validated when I saw it win.
 
 <figure>
-    <img src="https://i.imgur.com/7ilwtXh.png" alt="Poll by SwissDevJobs on LinkedIn" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-attention-residue/02-fc88560b.png" alt="Poll by SwissDevJobs on LinkedIn" style="width:100%">
 </figure>
 
 Still, the result stayed in mind longer rent-free because something felt missing, the WHY behind.
@@ -37,7 +37,7 @@ There is a concept in psychology called ***attention residue***. It describes wh
 The research is careful to distinguish attention residue from related concepts - ruminations, attentional focus or psychological presence, and defines it as evaluative, reflective thoughts about Task A that spill into Task B. It's unintentional, automatic and hard to suppress.
 
 <figure>
-    <img src="https://i.imgur.com/I9fmOl5.png" alt="Different types of persistent thoughts" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-attention-residue/03-307c85f2.png" alt="Different types of persistent thoughts" style="width:100%">
 </figure>
 
 The idea itself is simple. We move from Task A to Task B, but part of our mind stays behind. We’re technically working on Task B, yet Task A hasn’t let go. The thing is that lingering cognition creates cognitive load, and under cognitive load our performance tends to suffer. 
@@ -47,7 +47,7 @@ What's interesting is that this doesn't require multitasking as you might have t
 And often it doesn't. 
 
 <figure>
-    <img src="https://i.imgur.com/JcwVIRp.png" alt="Our thoughts often stay on the previous task" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-attention-residue/04-daa8232f.png" alt="Our thoughts often stay on the previous task" style="width:100%">
 </figure>
 
 It could sound reasonable that thoughts about unfinished work persist and interfere with whatever comes next. More surprisingly though, thoughts persist even after a task is finished. We often keep processing completing tasks, revising them, second-guessing: *could I have done it better?*, *did I miss something?*. How many times have you sold a math problem, written down the answer, and then still wonder whether there was a more elegant solution? That post-completion processing is also an attention residue. 
@@ -61,7 +61,7 @@ What helps people reach that point turns out to depend a lot on context. Time pr
 Prior research shows that under high time pressure, people narrow the number of alternatives they consider. Exploratory behavior drops. Attention focuses on the fastest path to completion. Under low time pressure, the opposite happens. People stay cognitively open longer, consider more alternatives, and delay final decisions.
 
 <figure>
-    <img src="https://i.imgur.com/kfLKaIj.png" alt="High time pressure leads us to dial down exploratory behavior" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-attention-residue/05-78520263.png" alt="High time pressure leads us to dial down exploratory behavior" style="width:100%">
         <figcaption style="text-align: center;">
         High time pressure leads us to dial down exploratory behavior<br>
     </figcaption>
@@ -72,7 +72,7 @@ There’s more. Studies on decision-making and choice show that the fewer option
 By contrast, people who choose among many alternatives tend to experience more regret - even if they carefully evaluated their options. More thinking doesn’t necessarily buy us more peace of mind.
 
 <figure>
-    <img src="https://i.imgur.com/B81rDSY.png" alt="High time pressure leads us to dial down exploratory behavior" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-attention-residue/06-636e849b.png" alt="High time pressure leads us to dial down exploratory behavior" style="width:100%">
         <figcaption style="text-align: center;">
         Fewer alternatives lead to more confidence and satisfaction<br>
     </figcaption>
@@ -81,7 +81,7 @@ By contrast, people who choose among many alternatives tend to experience more r
 All of this suggests that it’s not just whether we finish a task before switching, but how we finish it. Finishing under time pressure seems to increase confidence and reduce attention residue.
 
 <figure>
-    <img src="https://i.imgur.com/e33ZmFQ.png" alt="High time pressure leads us to dial down exploratory behavior" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-attention-residue/07-4701cf0a.png" alt="High time pressure leads us to dial down exploratory behavior" style="width:100%">
         <figcaption style="text-align: center;">
         Completing tasks under time pressure leads to more confidence and less attention residue<br>
     </figcaption>
@@ -90,7 +90,7 @@ All of this suggests that it’s not just whether we finish a task before switch
 Leroy tested this directly in two studies. Participants - undergraduates - worked on a word puzzle (Task A) under conditions of high or low perceived time pressure. The task was framed as either finishable or unfinishable. Afterward, they switched to a different task (Task B), where attention residue was measured using a lexical decision test.
 
 <figure>
-    <img src="https://i.imgur.com/SSrhDNe.png" alt="High time pressure leads us to dial down exploratory behavior" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-attention-residue/08-5ddc1661.png" alt="High time pressure leads us to dial down exploratory behavior" style="width:100%">
         <figcaption style="text-align: center;">
         Participants were assigned random categories, and afterwards their performance was measured<br>
     </figcaption>
@@ -105,7 +105,7 @@ People who finished Task A under high time pressure showed less attention residu
 Simply finishing wasn’t enough. Participants who completed Task A under low time pressure reported more residue than those under high pressure. Time pressure moderated the effect of completion.
 
 <figure>
-    <img src="https://i.imgur.com/FZ5UJZq.png" alt="High time pressure leads us to dial down exploratory behavior" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/on-attention-residue/09-1691e232.png" alt="High time pressure leads us to dial down exploratory behavior" style="width:100%">
         <figcaption style="text-align: center;">
         Those who finished Task A under high pressure showed better performance in Task B<br>
     </figcaption>

@@ -13,7 +13,7 @@ related_articles:
 ---
 
 <figure>
-    <img src="https://i.imgur.com/GSfq3xf.png" alt="Spring Boot Security 6, OAuth 2 and Angular 17" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/auth-with-sb-via-multiple-identity-providers-1/01-00b1eb22.png" alt="Spring Boot Security 6, OAuth 2 and Angular 17" style="width:100%">
 </figure>
 
 In the second part of this series, we focus on setting up the service and controller layer to handle the traditional email-password login flow. Additionally, we’ll cover fetching the logged-in user’s information, building upon the groundwork established in the first part. I encourage you to have a look at the introduction, if you have not read it yet.

@@ -3,11 +3,11 @@ layout: post
 title: On How Grainient Was Born
 author: Ani Talakhadze
 summary: Grainient is my first iOS app that turns colors from photos into beautiful animated grainy gradients.
-preview_image: https://i.imgur.com/OQolX6l.png
+preview_image: https://media.anitalakhadze.dev/site/grainient-ios-banner.png
 ---
 
 <figure>
-    <img src="https://i.imgur.com/OQolX6l.png" alt="Grainient iOS App" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/site/grainient-ios-banner.png" alt="Grainient iOS App" style="width:100%">
         <figcaption style="text-align: center;">
         Grainient iOS App<br>
     </figcaption>

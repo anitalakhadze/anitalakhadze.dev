@@ -12,7 +12,7 @@ related_articles:
     url: /practices-for-cleaner-code/
 ---
 
-![captionless image](https://miro.medium.com/v2/resize:fit:1210/format:webp/1*QXK9vB03OsZKF-jB8-uUyg.png)
+![captionless image](https://media.anitalakhadze.dev/posts/essential-stream-operations-in-java/01-01510511.webp)
 
 We all agree that building a strong foundation is crucial for becoming a proficient developer. With that in mind, streams are undeniably among the handiest tools in our arsenal for solving various problems.
 

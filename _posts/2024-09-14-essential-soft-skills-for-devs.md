@@ -13,7 +13,7 @@ related_articles:
 ---
 
 <figure>
-  <img src="https://i.imgur.com/24surD1.png" alt="Communication" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/essential-soft-skills-for-devs/01-df0eab9c.png" alt="Communication" style="width:100%">
 </figure>
 
 > Good communication is arguably the most important for success in any team. 
@@ -30,7 +30,7 @@ Our work isn't done in isolation. Each team member plays a part, whether it's th
 > Regularly sync with your team members. It's more than just sharing updates  -  it's about creating a culture where everyone feels encouraged to contribute, collaborate, and move the project forward.
 
 <figure>
-  <img src="https://i.imgur.com/viW7HvV.png" alt="Time Management" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/essential-soft-skills-for-devs/02-b03dcb3c.png" alt="Time Management" style="width:100%">
 </figure>
 
 > Managing time has become harder as our tasks get more complex and varied. 
@@ -46,7 +46,7 @@ Start by being more mindful of how you manage your time, and you'll naturally st
 > Identify and prioritize your tasks, focus on the most important items first to complete them on time.
 
 <figure>
-  <img src="https://i.imgur.com/ZZMNcBN.png" alt="Collaboration and Teamwork" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/essential-soft-skills-for-devs/03-64e67322.png" alt="Collaboration and Teamwork" style="width:100%">
 </figure>
 
 > Some might say collaboration is just another form of communication, 
@@ -62,7 +62,7 @@ I understand the temptation of working alone, I do  -  sometimes you just wa
 > Mutual respect is key. Be humble enough to accept objective feedback and eager to grow from it.
 
 <figure>
-  <img src="https://i.imgur.com/v26HQRv.png" alt="Adaptability" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/essential-soft-skills-for-devs/04-e6036867.png" alt="Adaptability" style="width:100%">
 </figure>
 
 > Adaptability is not just about knowing several languages or frameworks; 
@@ -77,7 +77,7 @@ To improve, develop a flexible mindset. Treat unfamiliar things as chances to gr
 > Be open to learning new tools, frameworks, and even new ways of thinking.
 
 <figure>
-  <img src="https://i.imgur.com/dMffGNN.png" alt="Attention to Details" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/essential-soft-skills-for-devs/05-196ee811.png" alt="Attention to Details" style="width:100%">
 </figure>
 
 > As tasks get more complex, being diligent and attentive to details becomes even more important. 
@@ -92,7 +92,7 @@ Look at tasks from different angles and question even small assumptions. The det
 > Paying attention to the details leads to improved collaboration, cleaner code, and a more successful project.
 
 <figure>
-  <img src="https://i.imgur.com/NujKQ1z.png" alt="Emotional Intelligence" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/essential-soft-skills-for-devs/06-dd2399f6.png" alt="Emotional Intelligence" style="width:100%">
 </figure>
 
 > Being aware of your own feelings and those of others, and practicing empathy, won't directly solve bugs, 
@@ -108,7 +108,7 @@ View situations from different angles and question your assumptions. Instead of 
 > A little empathy can often make a big difference.
 
 <figure>
-  <img src="https://i.imgur.com/PjlQQf5.png" alt="Continuous Learning" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/essential-soft-skills-for-devs/07-5c074589.png" alt="Continuous Learning" style="width:100%">
 </figure>
 
 > Last, but certainly not least  -  continuous learning is a must.

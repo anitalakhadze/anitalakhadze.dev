@@ -47,7 +47,7 @@ This is a coarser-grained set of authorities granted to the user (for example, R
 Spring Boot includes a spring-boot-starter-security package that collects all Spring Security dependencies in one place. Adding this dependency to the classpath causes the login form to be created automatically. The username is “user” by default, and the password is logged in the app, as seen in the image.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*kbcWtAU6Qt3RnxL7QJ8K9w.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-core-concepts/01-d98c7916.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Spring Security Form Login
 </center></figcaption>
 </figure>
@@ -55,7 +55,7 @@ Spring Boot includes a spring-boot-starter-security package that collects all Sp
 The password is automatically refreshed each time the program is relaunched, however we may change this setting and specify the desired username and password in the application.properties file. This might be beneficial for debugging. The password will no longer be logged in the software after that. We’ll get the Spring Boot default Whitelabel Error Page after successfully logging in.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*wTjoeijirz6awP7T9mksSA.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-core-concepts/02-b6f143ff.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Overriding default settings from application.properties
 </center></figcaption>
 </figure>

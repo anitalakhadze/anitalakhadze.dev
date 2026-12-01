@@ -13,7 +13,7 @@ related_articles:
 ---
 
 <figure>
-    <img src="https://i.imgur.com/GSfq3xf.png" alt="Spring Boot Security 6, OAuth 2 and Angular 17" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/auth-with-sb-via-multiple-identity-providers-1/01-00b1eb22.png" alt="Spring Boot Security 6, OAuth 2 and Angular 17" style="width:100%">
 </figure>
 
 Initially, I was quite hesitant to write this fourth and final part of the series because I wasn’t sure if readers were following along or finding it helpful. However, I was genuinely surprised when several people reached out, asking about the Angular section.
@@ -51,7 +51,7 @@ ng serve --open
 You should see something like this:
 
 <figure>
-    <img src="https://i.imgur.com/DeSQfXf.png" alt="Default welcome app created by the Angular CLI" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/auth-with-sb-via-multiple-identity-providers-4/01-45ee0530.png" alt="Default welcome app created by the Angular CLI" style="width:100%">
     <figcaption style="text-align: center;">
         Default welcome app created by the Angular CLI<br>
     </figcaption>
@@ -1252,7 +1252,7 @@ app.oauth2.authorizedRedirectUris=http://localhost:4200/oauth2/redirect
 Finally, open the database in backend (or use CLI if preferred) and add the user to be able to login (you can create a separate admin application for user registration later):
 
 <figure>
-    <img src="https://i.imgur.com/Xko8RrO.png" alt="Registering user in the database to enable logging in" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/auth-with-sb-via-multiple-identity-providers-4/02-a0ac3e5f.png" alt="Registering user in the database to enable logging in" style="width:100%">
     <figcaption style="text-align: center;">
         Registering user in the database to enable logging in<br>
     </figcaption>
@@ -1261,7 +1261,7 @@ Finally, open the database in backend (or use CLI if preferred) and add the user
 **And… drum roll, please:**
 
 <figure>
-    <img src="https://i.imgur.com/CHdu04o.gif" alt="Demonstrating different login flows" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/auth-with-sb-via-multiple-identity-providers-4/03-c876fb77.gif" alt="Demonstrating different login flows" style="width:100%">
     <figcaption style="text-align: center;">
         Demonstrating different login flows<br>
     </figcaption>

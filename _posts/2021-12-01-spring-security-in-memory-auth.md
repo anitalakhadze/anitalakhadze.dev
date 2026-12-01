@@ -36,7 +36,7 @@ There is a method already present in the application named configure() that acce
 Firstly create a new project and add Spring Security and Spring Web dependencies from Sring Initializr. Then create a new package “security” and a class inside of that package — SecurityConfiguration. The important thing is for it to extend a special class called WebSecurityConfigurerAdapter. Then we have to override its method configure(). This class has many options for method configure(), however, we want the one which takes AuthenticationManagerBuilder as an argument.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*vJOwHrfyApeWAqCquSG-Fw.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-in-memory-auth/01-49806377.webp" alt="Trulli" style="width:100%">
   <figcaption><center>configure(AuthenticationManagerBuilder auth) method
 </center></figcaption>
 </figure>
@@ -46,7 +46,7 @@ First and foremost, we must choose the type of authentication we require, as thi
 We’re setting up the authentication to be in-memory, so we’ll need to supply the user’s username, password, and role. We’ll use the method chaining pattern to avoid dealing with a large number of objects. The final step is to use the @EnableWebSecurity annotation to activate this setting and inform Spring Boot Security that it is a web security configuration. Other methods of security exist, but they are outside the scope of this article. We’re just dealing with web applications for now.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*GrXXQYGvWk-ayghB80poKg.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-in-memory-auth/02-69478b5a.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Setting up in-memory authentication and enabling web security
 </center></figcaption>
 </figure>
@@ -59,7 +59,7 @@ There’s one more thing to do. When it comes to usernames and passwords, we don
 Spring Security supports a number of encoding mechanisms; however, for the sake of this tutorial, we will return a NoOpPasswordEncoder instance, which does nothing and works with plain text. Of course, this is for the sake of development. In general, the BCrypt password encoder is the best option since it employs more powerful algorithms than MD5 or Sha password encoders.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*pclh9wrIbPW1YofI7Y8v5Q.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-in-memory-auth/03-992ce3ad.webp" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
@@ -67,7 +67,7 @@ Spring Security supports a number of encoding mechanisms; however, for the sake 
 After that, we may launch our program, visit the web page, and log in using our credentials in peace.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*ZyfFonMPVKFC5D05XmV3Wg.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-in-memory-auth/04-a10be07b.webp" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
@@ -75,7 +75,7 @@ After that, we may launch our program, visit the web page, and log in using our 
 We can use a very handy method named and() for adding as many users as we want.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*QoclvVuyPxPbdCI8y5fbjA.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/spring-security-in-memory-auth/05-43db3e94.webp" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>

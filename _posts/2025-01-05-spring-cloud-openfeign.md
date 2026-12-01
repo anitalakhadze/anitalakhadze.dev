@@ -12,7 +12,7 @@ related_articles:
 ---
 
 <figure>
-    <img src="https://i.imgur.com/tZO33tK.png" alt="Cleaner code with optional" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/spring-cloud-openfeign/01-5fa29fde.png" alt="Cleaner code with optional" style="width:100%">
 </figure>
 
 If you’ve ever tried to make an HTTP call in a Spring Boot project, you know it’s not as straightforward as it seems. Sure, you just need an HTTP client, but when you start looking at the options — RestClient, WebClient, RestTemplate… and all the manual configurations — it can quickly get overwhelming.
@@ -261,7 +261,7 @@ public class PostController {
 **Let’s test the results:**
 
 <figure>
-    <img src="https://i.imgur.com/3KaEKRd.gif" alt="Testing controller methods one by one showcasing Feign client at work" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/spring-cloud-openfeign/02-ad43cfe2.gif" alt="Testing controller methods one by one showcasing Feign client at work" style="width:100%">
     <figcaption style="text-align: center;">
         Testing controller methods one by one showcasing Feign client at work<br>
     </figcaption>
@@ -382,7 +382,7 @@ public interface PostClient {
 If something goes wrong with the service you’re consuming, the fallback implementation takes over. Simple and convenient.
 
 <figure>
-    <img src="https://i.imgur.com/tSQC6wu.gif" alt="Intentionally modifying service URL to cause a failure, demonstrating the use of fallback implementation in such cases" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/spring-cloud-openfeign/03-594d1a7b.gif" alt="Intentionally modifying service URL to cause a failure, demonstrating the use of fallback implementation in such cases" style="width:100%">
     <figcaption style="text-align: center;">
         Intentionally modifying service URL to cause a failure, demonstrating the use of fallback implementation in such cases<br>
     </figcaption>

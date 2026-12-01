@@ -12,7 +12,7 @@ related_articles:
     url: /intellij-insider-getting-started/
 ---
 
-![* Squash — The fruit of edible species is usually served as a cooked vegetable.](https://miro.medium.com/v2/resize:fit:1400/format:webp/0*5wLgv12oG7pTrpYI.jpg)
+![* Squash — The fruit of edible species is usually served as a cooked vegetable.](https://media.anitalakhadze.dev/posts/git-squash-or-squashnt/01-71d0f150.webp)
 
 We’ve all been there — staring at a long list of commits with messages like _“fix typo,”_ _“missing file,”_ or the adorable _“final final version.”_ A lot of intrusive thoughts may be roaming wildly into our heads, but one of them could be:
 
@@ -20,7 +20,7 @@ We’ve all been there — staring at a long list of commits with messages like 
 
 At one point, I was team _leave-them-be_, and now I’m fully on team _squash-them-at-any-price_. But, I’ve been thinking and like most things in tech, the answer is
 
-![captionless image](https://miro.medium.com/v2/resize:fit:800/format:webp/0*E5Bx1jB92uOUXF96.jpg)
+![captionless image](https://media.anitalakhadze.dev/posts/git-squash-or-squashnt/02-cfc2c85d.webp)
 
 **When Squashing Makes Sense**
 ------------------------------
@@ -31,7 +31,7 @@ Squashing is a great way to keep our commit history clean and readable, especial
 
 When working on a feature, we might have multiple commits that represent trial-and-error steps. While that history was useful during development, does the main branch _(or anybody, for that matter)_ really need to know that we tried three different variable names? Or what were the steps of implementation? Probably not _(seriously, not!)_. Squashing them into a single, meaningful commit results in a cleaner history.
 
-![Merging a feature branch: BEFORE squashing](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*nMF35mGxbII5qpznNfYLww.png)![Merging a feature branch: AFTER squashing](https://miro.medium.com/v2/resize:fit:1400/format:webp/1*wYCT9WfkiL8dHKVDISlHsA.png)
+![Merging a feature branch: BEFORE squashing](https://media.anitalakhadze.dev/posts/git-squash-or-squashnt/03-67a9c0ce.webp)![Merging a feature branch: AFTER squashing](https://media.anitalakhadze.dev/posts/git-squash-or-squashnt/04-bc651446.webp)
 
 ### 🟢 **Reducing Noise in Commit Logs**
 

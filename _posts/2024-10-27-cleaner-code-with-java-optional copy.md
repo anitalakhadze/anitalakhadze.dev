@@ -12,7 +12,7 @@ related_articles:
 ---
 
 <figure>
-    <img src="https://i.imgur.com/g0Tv910.png" alt="Cleaner code with optional" style="width:100%">
+    <img src="https://media.anitalakhadze.dev/posts/cleaner-code-with-java-optional-copy/01-836f3b06.png" alt="Cleaner code with optional" style="width:100%">
 </figure>
 
 - How many times have you encountered a NullPointerException from who-knows-where?

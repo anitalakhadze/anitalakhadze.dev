@@ -36,7 +36,7 @@ curl -fsSL https://ollama.com/install.sh | sh
 You should be able to see a similar output after successful installation:
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*IfRktkoUhCiYhiyYniYi4w.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/springai-featuring-ollama/01-7f8dbed6.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Output in terminal after successful installation of Ollama
 </center></figcaption>
 </figure>
@@ -44,7 +44,7 @@ You should be able to see a similar output after successful installation:
 If we go to [Ollama’s GitHub repository](https://github.com/ollama/ollama) and read their documentation, we will discover that Ollama supports a REST API for running and managing models on localhost:11434. So, by just navigating to the mentioned address in your browser, you should be able to see their status message:
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*jgHF0dybGbqnMHVqoiw_Uw.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/springai-featuring-ollama/02-60ca1590.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Base URL where Ollama API server is running
 </center></figcaption>
 </figure>
@@ -57,7 +57,7 @@ However, we won’t be needing to interact with the model through the browser. W
 Let’s go ahead and create a new Spring Boot project from scratch. I will be using Java 17 with Gradle as a dependency manager.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*jTvUGJoG2o4h20-ZvMWssg.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/springai-featuring-ollama/03-681f9ef2.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Setting up a new Spring Boot project
 </center></figcaption>
 </figure>
@@ -65,7 +65,7 @@ Let’s go ahead and create a new Spring Boot project from scratch. I will be us
 As SpringAI project is still in its early stages, there is no pre-provided dependency in this list. So I will only be adding Spring Web from there:
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*cw9sW4ASUPppG-SrI56MwQ.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/springai-featuring-ollama/04-1c8ce551.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Adding dependencies to the Spring Boot project
 </center></figcaption>
 </figure>
@@ -165,7 +165,7 @@ class SpringaiOllamaDemoApplicationTests {
 Run the test and you should see the output like the following:
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/1*Lsdb-TkIJWGJtUuJDTbVQQ.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/springai-featuring-ollama/05-26a49b97.webp" alt="Trulli" style="width:100%">
   <figcaption><center>Successful output of using the Ollama chat client in tests
 </center></figcaption>
 </figure>

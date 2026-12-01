@@ -19,13 +19,13 @@ Developers spend a lot of time ensuring the program’s usual, desired flow even
 Without any work on the developer’s part, the applications built with Spring Boot automatically use the default error handling mechanism. During the startup, if no mappings for the /error endpoint are found, Spring Boot uses a catch-all Whitelabel Error Page containing the HTTP status code and an error message. If instead, you make a bad RESTful request, Spring Boot will deliver a JSON representation of the same error that it displays on the “Whitelabel” error page shown below:
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/0*okP0JjfCNziRvHQv" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/sb-exception-handling-guide/01-04a9d5b6.webp" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/0*i2yJmzAso0lru6-u" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/sb-exception-handling-guide/02-da44b0df.webp" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
@@ -154,13 +154,13 @@ As you can see, @RestControllerAdvice works by employing the @ExceptionHandler m
 Now, after we have gracefully handled each exception by returning our custom ErrorMessage, information about the exception is sufficient to deal with it on the client-side and display an appropriate message for the user. This ErrorMessage instance will be automatically serialized in JSON and used as the message body. This way, we have just created a custom error handling mechanism.
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/0*FlbzH3ujDB0u23Ov" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/sb-exception-handling-guide/03-02dde922.webp" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>
 
 <figure>
-  <img src="https://miro.medium.com/v2/resize:fit:720/format:webp/0*OmybgwGgZGPB7bHG" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/sb-exception-handling-guide/04-80c2f82d.webp" alt="Trulli" style="width:100%">
   <figcaption><center>
 </center></figcaption>
 </figure>

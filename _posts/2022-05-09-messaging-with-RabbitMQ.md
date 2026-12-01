@@ -74,7 +74,7 @@ AMQP brokers implement four basic exchange types:
 I tried to represent these exchange types with the following chart to make it easier to understand:
 
 <figure>
-  <img src="https://i.imgur.com/iRvOcHZ.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/messaging-with-rabbitmq/01-3146e697.png" alt="Trulli" style="width:100%">
   <figcaption><center>Four basic exchange types implemented by AMQP brokers
 </center></figcaption>
 </figure>
@@ -282,7 +282,7 @@ Start Docker and then run docker-compose up command in the root of the project w
 The output will look like this:
 
 <figure>
-  <img src="https://i.imgur.com/Ba3yGp7.png" alt="Trulli" style="width:100%">
+  <img src="https://media.anitalakhadze.dev/posts/messaging-with-rabbitmq/02-f5807153.png" alt="Trulli" style="width:100%">
   <figcaption><center>Successful output after running our app
 </center></figcaption>
 </figure>
