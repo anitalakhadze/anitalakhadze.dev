@@ -1,0 +1,40 @@
+---
+layout: null
+sitemap: false
+permalink: /sitemap.xml
+---
+{%- assign base_url = site.url | default: "https://www.anitalakhadze.dev" | append: site.baseurl -%}
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{%- for post in site.posts -%}
+  {%- unless post.sitemap == false or post.robots contains 'noindex' %}
+  <url>
+    <loc>{{ base_url | append: post.url | xml_escape }}</loc>
+    <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
+  </url>
+  {%- endunless -%}
+{%- endfor -%}
+{%- for page in site.pages -%}
+  {%- assign last_char = page.url | slice: -1, 1 -%}
+  {%- if last_char == "/" or page.url contains ".html" -%}
+    {%- unless page.sitemap == false or page.url == "/404.html" or page.robots contains 'noindex' or page.url contains '/assets/' %}
+  <url>
+    <loc>{{ base_url | append: page.url | xml_escape }}</loc>
+    <lastmod>{{ page.last_modified_at | default: page.date | default: site.time | date_to_xmlschema }}</lastmod>
+  </url>
+    {%- endunless -%}
+  {%- endif -%}
+{%- endfor -%}
+{%- for collection in site.collections -%}
+  {%- if collection.output and collection.label != "posts" -%}
+    {%- for doc in collection.docs -%}
+      {%- unless doc.sitemap == false or doc.robots contains 'noindex' %}
+  <url>
+    <loc>{{ base_url | append: doc.url | xml_escape }}</loc>
+    <lastmod>{{ doc.last_modified_at | default: doc.date | default: site.time | date_to_xmlschema }}</lastmod>
+  </url>
+      {%- endunless -%}
+    {%- endfor -%}
+  {%- endif -%}
+{%- endfor %}
+</urlset>

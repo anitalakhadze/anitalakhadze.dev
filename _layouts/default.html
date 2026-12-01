@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    {% assign public_url = "https://www.anitalakhadze.dev" %}
+    {% assign public_url = site.url | default: "https://www.anitalakhadze.dev" %}
     {% assign meta_title = page.title | default: site.title %}
     {% assign meta_description = page.description | default: page.summary | default: site.description %}
     {% assign page_url = public_url | append: site.baseurl | append: page.url %}
@@ -19,7 +19,10 @@
     <meta name="description" content="{{ meta_description | strip_html | normalize_whitespace | escape }}">
     <meta name="author" content="{{ meta_author | escape }}">
     <meta name="robots" content="{% if page.robots %}{{ page.robots }}{% else %}index, follow{% endif %}">
+    {% unless page.robots contains 'noindex' %}
     <link rel="canonical" href="{{ page_url }}">
+    {% endunless %}
+    {% feed_meta %}
     <meta property="og:title" content="{{ meta_title | escape }}">
     <meta property="og:description" content="{{ meta_description | strip_html | normalize_whitespace | escape }}">
     <meta property="og:url" content="{{ page_url }}">
@@ -52,6 +55,7 @@
         window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
     <script defer src="/_vercel/insights/script.js"></script>
+    {% include structured-data.html %}
 </head>
 
 <body>

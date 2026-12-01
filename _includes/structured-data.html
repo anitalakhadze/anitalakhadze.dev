@@ -1,0 +1,132 @@
+{%- unless page.robots contains 'noindex' -%}
+{%- assign ld_base_url = site.url | default: "https://www.anitalakhadze.dev" | append: site.baseurl -%}
+{%- assign ld_page_url = ld_base_url | append: page.url -%}
+{%- assign ld_title = page.title | default: site.title -%}
+{%- assign ld_description = page.description | default: page.summary | default: site.description | strip_html | normalize_whitespace -%}
+{%- assign ld_author_name = page.author | default: site.author | default: site.title -%}
+{%- assign ld_person_id = ld_base_url | append: "/#person" -%}
+{%- if page.layout == 'post' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": {{ ld_title | jsonify }},
+  "description": {{ ld_description | jsonify }},
+  "url": {{ ld_page_url | jsonify }},
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": {{ ld_page_url | jsonify }}
+  },
+  "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
+  "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
+  {%- if meta_image_url %}
+  "image": {{ meta_image_url | jsonify }},
+  {%- endif %}
+  "author": {
+    "@type": "Person",
+    "@id": {{ ld_person_id | jsonify }},
+    "name": {{ ld_author_name | jsonify }},
+    "url": {{ ld_base_url | append: "/about/" | jsonify }},
+    "sameAs": [
+      "https://www.linkedin.com/in/anitalakhadze/",
+      "https://github.com/anitalakhadze",
+      "https://x.com/anita_zero_one",
+      "https://medium.com/@anitalakhadze"
+    ]
+  },
+  "publisher": {
+    "@type": "Person",
+    "@id": {{ ld_person_id | jsonify }},
+    "name": {{ site.author | default: site.title | jsonify }},
+    "url": {{ ld_base_url | append: "/" | jsonify }}
+  }
+}
+</script>
+{%- elsif page.url == '/' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": {{ ld_base_url | append: "/#website" | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "url": {{ ld_base_url | append: "/" | jsonify }},
+      "description": {{ ld_description | jsonify }},
+      "publisher": {
+        "@id": {{ ld_person_id | jsonify }}
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": {{ ld_person_id | jsonify }},
+      "name": {{ site.author | default: site.title | jsonify }},
+      "alternateName": "Anita Talakhadze",
+      "url": {{ ld_base_url | append: "/" | jsonify }},
+      "sameAs": [
+        "https://www.linkedin.com/in/anitalakhadze/",
+        "https://github.com/anitalakhadze",
+        "https://x.com/anita_zero_one",
+        "https://medium.com/@anitalakhadze"
+      ]
+    }
+  ]
+}
+</script>
+{%- elsif page.url == '/about/' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ ld_page_url | jsonify }},
+  "name": {{ ld_title | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ ld_person_id | jsonify }},
+    "name": {{ site.author | default: site.title | jsonify }},
+    "alternateName": "Anita Talakhadze",
+    "url": {{ ld_base_url | append: "/" | jsonify }},
+    "jobTitle": "Product Engineer",
+    "sameAs": [
+      "https://www.linkedin.com/in/anitalakhadze/",
+      "https://github.com/anitalakhadze",
+      "https://x.com/anita_zero_one",
+      "https://medium.com/@anitalakhadze"
+    ]
+  }
+}
+</script>
+{%- elsif page.url == '/work/' -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": {{ ld_page_url | jsonify }},
+      "url": {{ ld_page_url | jsonify }},
+      "name": {{ ld_title | jsonify }},
+      "description": {{ ld_description | jsonify }}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Edoku",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "iOS, iPadOS",
+      "url": "https://edoku.app/",
+      "downloadUrl": "https://edoku.app/ios",
+      "image": "https://i.imgur.com/aesymOM.png",
+      "description": "Edoku is an offline, ad-free 9x9 Sudoku app for iPhone and iPad played with hand-drawn doodles instead of numbers.",
+      "author": {
+        "@type": "Person",
+        "@id": {{ ld_person_id | jsonify }},
+        "name": {{ site.author | default: site.title | jsonify }},
+        "alternateName": "Anita Talakhadze",
+        "url": {{ ld_base_url | append: "/about/" | jsonify }}
+      }
+    }
+  ]
+}
+</script>
+{%- endif -%}
+{%- endunless -%}

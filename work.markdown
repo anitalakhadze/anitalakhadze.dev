@@ -1,7 +1,8 @@
 ---
 layout: default
 title: Work
-description: Projects by Anita Talakhadze, with public links for support and privacy information.
+description: Projects by Anita Talakhadze, including Edoku — an offline, ad-free 9x9 Sudoku app for iPhone and iPad played with hand-drawn doodles.
+preview_image: https://i.imgur.com/aesymOM.png
 permalink: /work/
 ---
 
