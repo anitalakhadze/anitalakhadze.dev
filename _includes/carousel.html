@@ -2,7 +2,7 @@
 {% assign carousel_label = include.label | default: "Image gallery" %}
 
 {% if carousel_items and carousel_items.size > 0 %}
-<div class="post-carousel" data-carousel aria-label="{{ carousel_label | escape }}">
+<div class="post-carousel{% if include.variant %} post-carousel--{{ include.variant }}{% endif %}" data-carousel aria-label="{{ carousel_label | escape }}">
     <div class="post-carousel-viewport">
         {% for item in carousel_items %}
         <figure class="post-carousel-slide">
