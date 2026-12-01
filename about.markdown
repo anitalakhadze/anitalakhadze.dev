@@ -19,7 +19,7 @@ permalink: /about/
 
     <p>When I’m not coding or writing, I’m probably overthinking naming conventions, noticing design details I want to steal, or turning something completely unnecessary into a mini project for fun.</p>
 
-    <p>You can reach me via <a href="mailto:talakhadzeani@gmail.com">email</a>, <a href="https://www.linkedin.com/in/anitalakhadze/">LinkedIn</a>, or <a href="https://medium.com/@anitalakhadze">Medium</a>. Pigeons would probably also work, but I wouldn’t call them reliable.</p>
+    <p>You can reach me via <a href="mailto:talakhadzeani@gmail.com">email</a>, <a href="https://www.linkedin.com/in/anitalakhadze/">LinkedIn</a>, <a href="https://x.com/anita_zero_one">X</a>, or <a href="https://medium.com/@anitalakhadze">Medium</a>. Pigeons would probably also work, but I wouldn’t call them reliable.</p>
 
     <p>Cheers, 🤸🏻‍♀️</p>
   </div>
