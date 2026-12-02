@@ -7,6 +7,10 @@ preview_image: https://media.anitalakhadze.dev/site/edoku-ios-banner.png
 last_modified_at: 2026-12-01
 project: edoku
 related_articles:
+  - title: On Designing a Visual Game
+    url: /sudoku-without-numbers/
+  - title: Constraints Shape the Product
+    url: /building-an-offline-ad-free-puzzle-app/
   - title: On How Grainient Was Born
     url: /on-grainient-origin/
 board_evolution:

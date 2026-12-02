@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Building an Offline-First, Ad-Free, One-Time-Purchase Puzzle App
+title: Constraints Shape the Product
 author: Ani Talakhadze
 summary: Why Edoku is built to work completely offline with zero ads, a single one-time unlock instead of a subscription, and minimal anonymous analytics.
 preview_image: https://media.anitalakhadze.dev/site/edoku-ios-banner.png
@@ -9,7 +9,7 @@ project: edoku
 related_articles:
   - title: On How Edoku Was Born
     url: /on-how-edoku-was-born/
-  - title: "Sudoku Without Numbers: Designing a Visual Logic Game Around Doodles"
+  - title: On Designing a Visual Game
     url: /sudoku-without-numbers/
 subway_play:
   - src: https://media.anitalakhadze.dev/edoku-offline/01-playing-edoku-on-subway.jpg

@@ -1,14 +1,16 @@
 ---
 layout: post
-title: "Sudoku Without Numbers: Designing a Visual Logic Game Around Doodles"
+title: On Designing a Visual Game
 author: Ani Talakhadze
 summary: What happens when you keep classic 9x9 Sudoku rules intact and replace numbers 1-9 with hand-drawn doodles? Here is what changes for your brain, how pencilmarks work, and the strict readability rules behind every Edoku doodle pack.
 preview_image: https://media.anitalakhadze.dev/site/edoku-ios-banner.png
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-02
 project: edoku
 related_articles:
   - title: On How Edoku Was Born
     url: /on-how-edoku-was-born/
+  - title: Constraints Shape the Product
+    url: /building-an-offline-ad-free-puzzle-app/
   - title: On How Grainient Was Born
     url: /on-grainient-origin/
 doodle_packs:
